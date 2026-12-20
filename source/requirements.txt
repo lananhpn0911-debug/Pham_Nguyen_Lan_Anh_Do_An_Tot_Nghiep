@@ -1,0 +1,10 @@
+PySide6-Essentials==6.12.1
+pywin32==312
+openai==3.74.1
+httpx==0.29.0
+pymupdf==2.3
+python-docx==1.2.0
+openpyxl==3.1.5
+pydantic==2.14.4
+python-dotenv==1.2.4
+tzdata==2026.6

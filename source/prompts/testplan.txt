@@ -1,0 +1,1 @@
+Return exactly one plan for the provided evidence or merge partial plans. Include project information in introduction. Include risk and mitigation together for each risk. Identify unresolved questions in open_points. Mark unsupported strategy, environment, scope, criteria and assumptions Proposed or Need Confirmation.

@@ -1,0 +1,1 @@
+Compare requirements from different sources for incompatible rules or values. Return only definite contradictions as a JSON array of objects with requirement_ids (list of IDs on both sides) and reason (describe both claims). Do not treat missing information in one source alone as a contradiction.

@@ -1,0 +1,5 @@
+/dist/
+/SHA256SUMS.txt
+.env
+*.sqlite*
+*.log

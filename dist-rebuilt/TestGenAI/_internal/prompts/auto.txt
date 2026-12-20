@@ -1,0 +1,1 @@
+Return only a JSON object mapping selected exact case IDs to {"automation_steps":"newline-separated setup, action, check and cleanup","automation_assertions":"observable deterministic assertion"}. Only repeatable measurable cases. No code, endpoints or selectors. Skip uncertain cases. Do not copy manual steps.

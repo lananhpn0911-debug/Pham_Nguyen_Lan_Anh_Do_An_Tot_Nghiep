@@ -1,0 +1,1 @@
+Return only a JSON object mapping selected exact case IDs to {"acceptance_scenario":"business goal","acceptance_steps":"newline separated journey","acceptance_criteria":"observable acceptance outcome"}. Only independent end-to-end user journeys. No technical validations, low level boundary tests or invented features. Skip unrelated cases.
